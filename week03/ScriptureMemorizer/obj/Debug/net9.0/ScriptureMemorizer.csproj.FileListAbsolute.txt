@@ -1,0 +1,15 @@
+D:\BYU\week03\ScriptureMemorizer\obj\Debug\net9.0\ScriptureMemorizer.GeneratedMSBuildEditorConfig.editorconfig
+D:\BYU\week03\ScriptureMemorizer\obj\Debug\net9.0\ScriptureMemorizer.AssemblyInfoInputs.cache
+D:\BYU\week03\ScriptureMemorizer\obj\Debug\net9.0\ScriptureMemorizer.AssemblyInfo.cs
+D:\BYU\week03\ScriptureMemorizer\obj\Debug\net9.0\ScriptureMemorizer.csproj.CoreCompileInputs.cache
+D:\BYU\week03\ScriptureMemorizer\obj\Debug\net9.0\ScriptureMemorizer.sourcelink.json
+D:\BYU\week03\ScriptureMemorizer\bin\Debug\net9.0\ScriptureMemorizer.exe
+D:\BYU\week03\ScriptureMemorizer\bin\Debug\net9.0\ScriptureMemorizer.deps.json
+D:\BYU\week03\ScriptureMemorizer\bin\Debug\net9.0\ScriptureMemorizer.runtimeconfig.json
+D:\BYU\week03\ScriptureMemorizer\bin\Debug\net9.0\ScriptureMemorizer.dll
+D:\BYU\week03\ScriptureMemorizer\bin\Debug\net9.0\ScriptureMemorizer.pdb
+D:\BYU\week03\ScriptureMemorizer\obj\Debug\net9.0\ScriptureMemorizer.dll
+D:\BYU\week03\ScriptureMemorizer\obj\Debug\net9.0\refint\ScriptureMemorizer.dll
+D:\BYU\week03\ScriptureMemorizer\obj\Debug\net9.0\ScriptureMemorizer.pdb
+D:\BYU\week03\ScriptureMemorizer\obj\Debug\net9.0\ScriptureMemorizer.genruntimeconfig.cache
+D:\BYU\week03\ScriptureMemorizer\obj\Debug\net9.0\ref\ScriptureMemorizer.dll
