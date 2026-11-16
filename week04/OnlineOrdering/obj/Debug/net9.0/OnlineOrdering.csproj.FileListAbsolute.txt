@@ -1,0 +1,15 @@
+D:\BYU\week04\OnlineOrdering\bin\Debug\net9.0\OnlineOrdering.exe
+D:\BYU\week04\OnlineOrdering\bin\Debug\net9.0\OnlineOrdering.deps.json
+D:\BYU\week04\OnlineOrdering\bin\Debug\net9.0\OnlineOrdering.runtimeconfig.json
+D:\BYU\week04\OnlineOrdering\bin\Debug\net9.0\OnlineOrdering.dll
+D:\BYU\week04\OnlineOrdering\bin\Debug\net9.0\OnlineOrdering.pdb
+D:\BYU\week04\OnlineOrdering\obj\Debug\net9.0\OnlineOrdering.GeneratedMSBuildEditorConfig.editorconfig
+D:\BYU\week04\OnlineOrdering\obj\Debug\net9.0\OnlineOrdering.AssemblyInfoInputs.cache
+D:\BYU\week04\OnlineOrdering\obj\Debug\net9.0\OnlineOrdering.AssemblyInfo.cs
+D:\BYU\week04\OnlineOrdering\obj\Debug\net9.0\OnlineOrdering.csproj.CoreCompileInputs.cache
+D:\BYU\week04\OnlineOrdering\obj\Debug\net9.0\OnlineOrdering.sourcelink.json
+D:\BYU\week04\OnlineOrdering\obj\Debug\net9.0\OnlineOrdering.dll
+D:\BYU\week04\OnlineOrdering\obj\Debug\net9.0\refint\OnlineOrdering.dll
+D:\BYU\week04\OnlineOrdering\obj\Debug\net9.0\OnlineOrdering.pdb
+D:\BYU\week04\OnlineOrdering\obj\Debug\net9.0\OnlineOrdering.genruntimeconfig.cache
+D:\BYU\week04\OnlineOrdering\obj\Debug\net9.0\ref\OnlineOrdering.dll

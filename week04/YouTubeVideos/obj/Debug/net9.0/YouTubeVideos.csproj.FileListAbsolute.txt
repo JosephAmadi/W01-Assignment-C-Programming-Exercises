@@ -1,0 +1,15 @@
+D:\BYU\week04\YouTubeVideos\bin\Debug\net9.0\YouTubeVideos.exe
+D:\BYU\week04\YouTubeVideos\bin\Debug\net9.0\YouTubeVideos.deps.json
+D:\BYU\week04\YouTubeVideos\bin\Debug\net9.0\YouTubeVideos.runtimeconfig.json
+D:\BYU\week04\YouTubeVideos\bin\Debug\net9.0\YouTubeVideos.dll
+D:\BYU\week04\YouTubeVideos\bin\Debug\net9.0\YouTubeVideos.pdb
+D:\BYU\week04\YouTubeVideos\obj\Debug\net9.0\YouTubeVideos.GeneratedMSBuildEditorConfig.editorconfig
+D:\BYU\week04\YouTubeVideos\obj\Debug\net9.0\YouTubeVideos.AssemblyInfoInputs.cache
+D:\BYU\week04\YouTubeVideos\obj\Debug\net9.0\YouTubeVideos.AssemblyInfo.cs
+D:\BYU\week04\YouTubeVideos\obj\Debug\net9.0\YouTubeVideos.csproj.CoreCompileInputs.cache
+D:\BYU\week04\YouTubeVideos\obj\Debug\net9.0\YouTubeVideos.sourcelink.json
+D:\BYU\week04\YouTubeVideos\obj\Debug\net9.0\YouTubeVideos.dll
+D:\BYU\week04\YouTubeVideos\obj\Debug\net9.0\refint\YouTubeVideos.dll
+D:\BYU\week04\YouTubeVideos\obj\Debug\net9.0\YouTubeVideos.pdb
+D:\BYU\week04\YouTubeVideos\obj\Debug\net9.0\YouTubeVideos.genruntimeconfig.cache
+D:\BYU\week04\YouTubeVideos\obj\Debug\net9.0\ref\YouTubeVideos.dll
