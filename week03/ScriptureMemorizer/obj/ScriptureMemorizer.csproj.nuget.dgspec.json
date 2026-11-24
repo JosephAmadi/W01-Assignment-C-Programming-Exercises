@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "d:\\BYU\\week03\\ScriptureMemorizer\\ScriptureMemorizer.csproj": {}
+    "D:\\BYU\\week03\\ScriptureMemorizer\\ScriptureMemorizer.csproj": {}
   },
   "projects": {
-    "d:\\BYU\\week03\\ScriptureMemorizer\\ScriptureMemorizer.csproj": {
+    "D:\\BYU\\week03\\ScriptureMemorizer\\ScriptureMemorizer.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "d:\\BYU\\week03\\ScriptureMemorizer\\ScriptureMemorizer.csproj",
+        "projectUniqueName": "D:\\BYU\\week03\\ScriptureMemorizer\\ScriptureMemorizer.csproj",
         "projectName": "ScriptureMemorizer",
-        "projectPath": "d:\\BYU\\week03\\ScriptureMemorizer\\ScriptureMemorizer.csproj",
+        "projectPath": "D:\\BYU\\week03\\ScriptureMemorizer\\ScriptureMemorizer.csproj",
         "packagesPath": "C:\\Users\\kingj\\.nuget\\packages\\",
-        "outputPath": "d:\\BYU\\week03\\ScriptureMemorizer\\obj\\",
+        "outputPath": "D:\\BYU\\week03\\ScriptureMemorizer\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\kingj\\AppData\\Roaming\\NuGet\\NuGet.Config"

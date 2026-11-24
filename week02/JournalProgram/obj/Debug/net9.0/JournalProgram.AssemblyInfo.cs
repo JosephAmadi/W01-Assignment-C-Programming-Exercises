@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("JournalProgram")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b524c79f786c648362c3ea0b48b82685536211f3")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bdd604ce067452bef19a992a5a59cf2040f404ed")]
 [assembly: System.Reflection.AssemblyProductAttribute("JournalProgram")]
 [assembly: System.Reflection.AssemblyTitleAttribute("JournalProgram")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

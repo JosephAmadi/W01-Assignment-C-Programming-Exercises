@@ -1,0 +1,15 @@
+D:\BYU\week05\Mindfulness\bin\Debug\net9.0\Mindfulness.exe
+D:\BYU\week05\Mindfulness\bin\Debug\net9.0\Mindfulness.deps.json
+D:\BYU\week05\Mindfulness\bin\Debug\net9.0\Mindfulness.runtimeconfig.json
+D:\BYU\week05\Mindfulness\bin\Debug\net9.0\Mindfulness.dll
+D:\BYU\week05\Mindfulness\bin\Debug\net9.0\Mindfulness.pdb
+D:\BYU\week05\Mindfulness\obj\Debug\net9.0\Mindfulness.GeneratedMSBuildEditorConfig.editorconfig
+D:\BYU\week05\Mindfulness\obj\Debug\net9.0\Mindfulness.AssemblyInfoInputs.cache
+D:\BYU\week05\Mindfulness\obj\Debug\net9.0\Mindfulness.AssemblyInfo.cs
+D:\BYU\week05\Mindfulness\obj\Debug\net9.0\Mindfulness.csproj.CoreCompileInputs.cache
+D:\BYU\week05\Mindfulness\obj\Debug\net9.0\Mindfulness.sourcelink.json
+D:\BYU\week05\Mindfulness\obj\Debug\net9.0\Mindfulness.dll
+D:\BYU\week05\Mindfulness\obj\Debug\net9.0\refint\Mindfulness.dll
+D:\BYU\week05\Mindfulness\obj\Debug\net9.0\Mindfulness.pdb
+D:\BYU\week05\Mindfulness\obj\Debug\net9.0\Mindfulness.genruntimeconfig.cache
+D:\BYU\week05\Mindfulness\obj\Debug\net9.0\ref\Mindfulness.dll
