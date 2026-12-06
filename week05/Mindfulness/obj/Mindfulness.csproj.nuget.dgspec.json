@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "d:\\BYU\\week05\\Mindfulness\\Mindfulness.csproj": {}
+    "D:\\BYU\\week05\\Mindfulness\\Mindfulness.csproj": {}
   },
   "projects": {
-    "d:\\BYU\\week05\\Mindfulness\\Mindfulness.csproj": {
+    "D:\\BYU\\week05\\Mindfulness\\Mindfulness.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "d:\\BYU\\week05\\Mindfulness\\Mindfulness.csproj",
+        "projectUniqueName": "D:\\BYU\\week05\\Mindfulness\\Mindfulness.csproj",
         "projectName": "Mindfulness",
-        "projectPath": "d:\\BYU\\week05\\Mindfulness\\Mindfulness.csproj",
+        "projectPath": "D:\\BYU\\week05\\Mindfulness\\Mindfulness.csproj",
         "packagesPath": "C:\\Users\\kingj\\.nuget\\packages\\",
-        "outputPath": "d:\\BYU\\week05\\Mindfulness\\obj\\",
+        "outputPath": "D:\\BYU\\week05\\Mindfulness\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\kingj\\AppData\\Roaming\\NuGet\\NuGet.Config"
